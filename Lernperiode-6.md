@@ -85,22 +85,21 @@ Heute habe ich mein Ziel erreicht: Die Übungen werden jetzt in der Datenbank ge
 
 ### Planung 27.11.2026
 
-- [ ] Push/Pull/Legs-Split eingeben: Den Plan, die 3 Tage und pro Tag mindestens 3 Übungen mit INSERT in die neuen Tabellen speichern. Mit einer JOIN-Abfrage prüfen, ob alle Übungen beim richtigen Tag stehen.
+- [x] Push/Pull/Legs-Split eingeben: Den Plan, die 3 Tage und pro Tag mindestens 3 Übungen mit INSERT in die neuen Tabellen speichern. Mit einer JOIN-Abfrage prüfen, ob alle Übungen beim richtigen Tag stehen.
 
-- [ ] Menüpunkt «Plan auswählen» als eigene Klasse programmieren: Alle Pläne anzeigen, einen über die ID auswählen und seine Tage mit Übungen, Sätzen und Wiederholungen ausgeben. Mit Push/Pull/Legs und einer falschen ID testen.
+- [x] Menüpunkt «Plan auswählen» als eigene Klasse programmieren: Alle Pläne anzeigen, einen über die ID auswählen und seine Tage mit Übungen, Sätzen und Wiederholungen ausgeben. Mit Push/Pull/Legs und einer falschen ID testen.
 
-- [ ] Website vorbereiten: Ein Tutorial zu ASP.NET Core Web API anschauen und ein leeres Web-API-Projekt erstellen, das im Browser startet. Eine einfache HTML-Seite mit dem Titel «GymTracker» und einem Menü anzeigen.
+- [x] Website vorbereiten: Ein Tutorial zu ASP.NET Core Web API anschauen und ein leeres Web-API-Projekt erstellen, das im Browser startet. Eine einfache HTML-Seite mit dem Titel «GymTracker» und einem Menü anzeigen.
 
 
 #### Tagesreflexion
-
+Heute habe ich den Push/Pull/Legs-Split mit INSERT in die Datenbank eingegeben und mit einer JOIN-Abfrage geprüft, ob alle Übungen beim richtigen Tag stehen. Bei der JOIN-Abfrage musste ich zuerst herausfinden, welche Spalten zusammengehören. Danach habe ich den Menüpunkt «Plan auswählen» programmiert, der die Tage mit ihren Übungen anzeigt. Schwierig war, die JOIN-Abfrage aus SSMS in meinen C#-Code zu übernehmen. Am Schluss habe ich ein leeres Web-API-Projekt erstellt und eine erste HTML-Seite angezeigt, damit ich nächstes Mal mit der Website weitermachen kann. Nächstes Mal will ich die Übungen auf der Website anzeigen.
 
 ### Planung 04.12.2026
 
-
-- [ ] 
-- [ ] ...Ihr Text...
-- [ ] 
+- [ ] Datenbank mit der Web API verbinden: Die Klasse Datenbank mit dem Verbindungstext ins Web-API-Projekt übernehmen und das Paket Microsoft.Data.SqlClient installieren. Prüfen, ob das Projekt ohne Fehler startet.
+- [ ] Ersten API-Endpunkt programmieren: Einen GET-Endpunkt /uebungen erstellen, der alle Übungen aus der Datenbank als JSON zurückgibt. Im Browser die Adresse aufrufen und prüfen, ob alle Übungen angezeigt werden.
+- [ ] Übungen auf der HTML-Seite anzeigen: Mit JavaScript und fetch() die Übungen vom Endpunkt /uebungen holen und in einer Tabelle mit Name, Muskelgruppe und Maschine anzeigen. Eine neue Übung in SSMS hinzufügen und prüfen, ob sie nach dem Neuladen auf der Seite erscheint.
 
 
 #### Tagesreflexion
