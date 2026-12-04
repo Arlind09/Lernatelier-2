@@ -97,20 +97,21 @@ Heute habe ich den Push/Pull/Legs-Split mit INSERT in die Datenbank eingegeben u
 
 ### Planung 04.12.2026
 
-- [ ] Datenbank mit der Web API verbinden: Die Klasse Datenbank mit dem Verbindungstext ins Web-API-Projekt übernehmen und das Paket Microsoft.Data.SqlClient installieren. Prüfen, ob das Projekt ohne Fehler startet.
-- [ ] Ersten API-Endpunkt programmieren: Einen GET-Endpunkt /uebungen erstellen, der alle Übungen aus der Datenbank als JSON zurückgibt. Im Browser die Adresse aufrufen und prüfen, ob alle Übungen angezeigt werden.
-- [ ] Übungen auf der HTML-Seite anzeigen: Mit JavaScript und fetch() die Übungen vom Endpunkt /uebungen holen und in einer Tabelle mit Name, Muskelgruppe und Maschine anzeigen. Eine neue Übung in SSMS hinzufügen und prüfen, ob sie nach dem Neuladen auf der Seite erscheint.
+- [x] Datenbank mit der Web API verbinden: Die Klasse Datenbank mit dem Verbindungstext ins Web-API-Projekt übernehmen und das Paket Microsoft.Data.SqlClient installieren. Prüfen, ob das Projekt ohne Fehler startet.
+- [x] Ersten API-Endpunkt programmieren: Einen GET-Endpunkt /uebungen erstellen, der alle Übungen aus der Datenbank als JSON zurückgibt. Im Browser die Adresse aufrufen und prüfen, ob alle Übungen angezeigt werden.
+- [x] Übungen auf der HTML-Seite anzeigen: Mit JavaScript und fetch() die Übungen vom Endpunkt /uebungen holen und in einer Tabelle mit Name, Muskelgruppe und Maschine anzeigen. Eine neue Übung in SSMS hinzufügen und prüfen, ob sie nach dem Neuladen auf der Seite erscheint.
 
 
 #### Tagesreflexion
-
+Heute habe ich mit der Website angefangen. Ich habe ein Web-API-Projekt erstellt und mit meiner Datenbank verbunden, weil der Browser nicht direkt auf SQL zugreifen darf. Danach habe ich den Endpunkt /uebungen programmiert, der die Übungen als Liste von records ausliest und als JSON zurückgibt. Fehler wie die falsche Reihenfolge im record oder eine fehlende Klammer konnte ich mit der Fehlerliste finden. Am Schluss habe ich eine HTML-Seite gemacht, die die Übungen mit fetch() holt und in einer Tabelle anzeigt. Nächstes Mal gebe ich zuerst den Push/Pull/Legs-Split ein.
 
 ### Planung 11.12.2026
 
-
-- [ ] 
-- [ ] ...Ihr Text...
-- [ ] 
+- [ ] Push/Pull/Legs-Split eingeben: Den Plan, die 3 Tage und pro Tag mindestens 3 Übungen mit INSERT in die Tabellen speichern. Mit einer JOIN-Abfrage prüfen, ob alle Übungen beim richtigen Tag stehen.
+- [ ] Übung über die Website hinzufügen: Einen POST-Endpunkt /uebungen erstellen und auf der HTML-Seite ein Formular für Name, Muskelgruppe und Maschine einbauen. Eine Übung über das Formular speichern und prüfen, ob sie danach in der Tabelle erscheint.
+- [ ] Übung über die Website löschen: Einen DELETE-Endpunkt /uebungen/{id} erstellen und in jeder Tabellenzeile einen Löschen-Knopf einbauen. Eine Übung löschen und prüfen, ob sie aus der Tabelle und aus der Datenbank verschwindet.
+- [ ] Gym abchecken über die Website: Einen POST-Endpunkt /gymtage erstellen und auf der Seite einen Knopf «Heute im Gym» einbauen. Prüfen, ob der Tag gespeichert wird und ein zweiter Klick keinen doppelten Eintrag macht.
+- [ ] Gym-Tage anzeigen: Einen GET-Endpunkt /gymtage erstellen und auf der Seite anzeigen, an welchen Tagen ich im Gym war und wie oft diese Woche.
 
 
 #### Tagesreflexion
