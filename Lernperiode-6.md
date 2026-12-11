@@ -107,22 +107,23 @@ Heute habe ich mit der Website angefangen. Ich habe ein Web-API-Projekt erstellt
 
 ### Planung 11.12.2026
 
-- [ ] Push/Pull/Legs-Split eingeben: Den Plan, die 3 Tage und pro Tag mindestens 3 Übungen mit INSERT in die Tabellen speichern. Mit einer JOIN-Abfrage prüfen, ob alle Übungen beim richtigen Tag stehen.
-- [ ] Übung über die Website hinzufügen: Einen POST-Endpunkt /uebungen erstellen und auf der HTML-Seite ein Formular für Name, Muskelgruppe und Maschine einbauen. Eine Übung über das Formular speichern und prüfen, ob sie danach in der Tabelle erscheint.
-- [ ] Übung über die Website löschen: Einen DELETE-Endpunkt /uebungen/{id} erstellen und in jeder Tabellenzeile einen Löschen-Knopf einbauen. Eine Übung löschen und prüfen, ob sie aus der Tabelle und aus der Datenbank verschwindet.
-- [ ] Gym abchecken über die Website: Einen POST-Endpunkt /gymtage erstellen und auf der Seite einen Knopf «Heute im Gym» einbauen. Prüfen, ob der Tag gespeichert wird und ein zweiter Klick keinen doppelten Eintrag macht.
-- [ ] Gym-Tage anzeigen: Einen GET-Endpunkt /gymtage erstellen und auf der Seite anzeigen, an welchen Tagen ich im Gym war und wie oft diese Woche.
+- [x] Push/Pull/Legs-Split eingeben: Den Plan, die 3 Tage und pro Tag mindestens 3 Übungen mit INSERT in die Tabellen speichern. Mit einer JOIN-Abfrage prüfen, ob alle Übungen beim richtigen Tag stehen.
+- [x] Übung über die Website hinzufügen: Einen POST-Endpunkt /uebungen erstellen und auf der HTML-Seite ein Formular für Name, Muskelgruppe und Maschine einbauen. Eine Übung über das Formular speichern und prüfen, ob sie danach in der Tabelle erscheint.
+- [x] Übung über die Website löschen: Einen DELETE-Endpunkt /uebungen/{id} erstellen und in jeder Tabellenzeile einen Löschen-Knopf einbauen. Eine Übung löschen und prüfen, ob sie aus der Tabelle und aus der Datenbank verschwindet.
+- [x] Gym abchecken über die Website: Einen POST-Endpunkt /gymtage erstellen und auf der Seite einen Knopf «Heute im Gym» einbauen. Prüfen, ob der Tag gespeichert wird und ein zweiter Klick keinen doppelten Eintrag macht.
+- [x] Gym-Tage anzeigen: Einen GET-Endpunkt /gymtage erstellen und auf der Seite anzeigen, an welchen Tagen ich im Gym war und wie oft diese Woche.
 
 
 #### Tagesreflexion
 
+Heute ist meine Website zum ersten Mal richtig interaktiv geworden. Zuerst habe ich schnell den Push/Pull/Legs-Split mit INSERT eingegeben und mit einer JOIN-Abfrage geprüft. Dann kam der grössere Teil: ein Formular, mit dem ich über einen POST-Endpunkt neue Übungen direkt auf der Website speichern kann, und ein Löschen-Knopf in jeder Zeile, der einen DELETE-Endpunkt aufruft. Schwierig war, dass die Tabelle nach dem Hinzufügen oder Löschen neu geladen wird Zum Schluss habe ich das Gym-Abchecken eingebaut: Ein Klick auf «Heute im Gym» trägt den Tag ein, und darunter sehe ich sofort, wie oft ich diese Woche trainiert habe. Nächstes Mal will ich die Website mit CSS gestalten und die Pläne anzeigen.
 
 ### Planung 18.12.2026
 
-
-- [ ] 
-- [ ] ...Ihr Text...
-- [ ] 
+- [ ] Pläne auf der Website anzeigen: Einen GET-Endpunkt /plaene erstellen, der alle Pläne mit ihren Tagen und Übungen per JOIN ausliest. Auf der Seite den Push/Pull/Legs-Split mit allen Tagen, Übungen, Sätzen und Wiederholungen anzeigen.
+- [ ] Plan auswählen: Auf der Website eine Auswahlliste mit allen Plänen einbauen. Beim Auswählen nur die Tage und Übungen dieses Plans anzeigen und mit einem zweiten Test-Plan prüfen, ob der Wechsel funktioniert.
+- [ ] Satz über die Website erfassen: Einen POST-Endpunkt /saetze erstellen und ein Formular mit Übung, Gewicht und Wiederholungen einbauen. Einen Satz speichern und in SSMS prüfen, ob er mit dem heutigen Training gespeichert wurde.
+- [ ] Website mit CSS gestalten: Eine eigene CSS-Datei in wwwroot erstellen und Tabellen, Knöpfe und Formulare einheitlich gestalten. Die Seite so aufteilen, dass Übungen, Gym-Tage und Pläne klar getrennt sind.
 
 
 #### Tagesreflexion
